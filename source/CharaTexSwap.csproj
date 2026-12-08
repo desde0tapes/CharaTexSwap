@@ -2,7 +2,7 @@
 
 	<PropertyGroup>
 		<TargetFramework>net472</TargetFramework>
-		<AssemblyName>ChargingDelay</AssemblyName>
+		<AssemblyName>CharaTexSwap</AssemblyName>
 		<Description>Character deep texture swapper. With Emissions overrider and separate materials swapper.</Description>
 		<Version>1.4.0</Version>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
