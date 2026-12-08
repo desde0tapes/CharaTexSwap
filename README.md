@@ -45,7 +45,7 @@ Remember that this requires you a) for the character not have any emissions orig
 You can find lots of retexture of BRC characters in GameBanana !
 
 Besides that, if its a port of another game's character for example Gum from Jet Set Radio, you can look for the original texture on the JSR wiki, alter it, and see if it matches the one from the BRC crewboom port. 
-Consider that its a hit-and-miss considering some character creators modify or arrange the original textures, making your retextures not match the one used in the CB character.
+Consider that its a hit-and-miss considering some character creators modify or arrange the original textures, making your retextures not match the one used in the CB character. Other examples to find probable matching textures are Models Resource and Sketchfab, specially if you found the exact model of the character you want to swap its textures.
 
 But unless you own any of your characters and / or have access to the exact textures the character you want to change uses, you will not be able to change them and them to look good.
 
