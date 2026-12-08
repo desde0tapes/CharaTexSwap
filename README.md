@@ -6,6 +6,12 @@
 
 BombRush Cyberfunk character deep texture swapper. With Emissions overrider and separate materials swapper.
 
+## DIFFERENCE FROM DRIPREMIX?
+
+I noticed some people including me can't get DripRemix to change its texture's for some or all their characters. So i made this plugin to directly adress that.
+
+It is compatible with Drip Remix though its obviously targeted to players that couldn't get the textures to swap on their characters on DripRemix in the first place.
+
 
 ## HOW TO INSTALL?
 
@@ -33,3 +39,14 @@ Optional emissions will lay in a folder you create as **CharaEmissions**
 <img width="947" height="612" alt="image" src="https://github.com/user-attachments/assets/3d1a9482-04a2-4220-9830-42f1b34475da" />
 
 Remember that this requires you a) for the character not have any emissions originally in the spots you want, otherwise the two emissions will merge. or b) requires you to KNOW the texture file name of the emission file the character originally has, you write it in the Emissions Textures to Nuke field and then you reference your custom Emission file.
+
+## Where to get textures?
+
+You can find lots of retexture of BRC characters in GameBanana !
+
+Besides that, if its a port of another game's character for example Gum from Jet Set Radio, you can look for the original texture on the JSR wiki, alter it, and see if it matches the one from the BRC crewboom port. 
+Consider that its a hit-and-miss considering some character creators modify or arrange the original textures, making your retextures not match the one used in the CB character.
+
+But unless you own any of your characters and / or have access to the exact textures the character you want to change uses, you will not be able to change them and them to look good.
+
+On the other hand, if you are the creator and dont have or dont want access the model texture and rebuild the character, you can use CharaTexSwap to use your textures modified on your character to match perfectly !
